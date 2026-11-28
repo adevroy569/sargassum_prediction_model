@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-11-28T15:00:00+00:00",
+ "issued_at": "2026-11-28T23:00:00+00:00",
  "afai_scene_time": "2026-11-27 12:00:00",
- "current_field_time": "2026-11-28 13:00:00",
+ "current_field_time": "2026-11-28 20:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-11-28",
@@ -30,68 +30,68 @@
   "2026-12-14"
  ],
  "offshore_wet_tonnes": 1826946.6,
- "predicted_stranding_tonnes": 88193.7,
- "predicted_h2s_tonnes": 67.4776,
- "predicted_nh3_tonnes": 21.0868,
+ "predicted_stranding_tonnes": 75342.6,
+ "predicted_h2s_tonnes": 57.7476,
+ "predicted_nh3_tonnes": 18.0461,
  "worst_segments": [
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 46.31,
+   "kg_per_m": 45.89,
    "risk_tier": "high"
   },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 38.55,
+   "kg_per_m": 37.77,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 38.36,
+   "kg_per_m": 34.47,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU027",
-   "kg_per_m": 25.09,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Ceiba / Roosevelt Roads",
-   "seg_id": "PU096",
-   "kg_per_m": 16.22,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Guayanilla",
-   "seg_id": "PU023",
-   "kg_per_m": 15.89,
+   "kg_per_m": 21.46,
    "risk_tier": "high"
   },
   {
    "name": "Fajardo / Las Cabezas",
    "seg_id": "PU094",
-   "kg_per_m": 15.67,
+   "kg_per_m": 15.54,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU028",
-   "kg_per_m": 12.05,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 11.26,
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU096",
+   "kg_per_m": 15.2,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU106",
-   "kg_per_m": 11.19,
+   "kg_per_m": 12.62,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 9.72,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Guayanilla",
+   "seg_id": "PU024",
+   "kg_per_m": 7.9,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU097",
+   "kg_per_m": 7.34,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 105 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 109 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 109,
-   "covered_hours": 105.0,
+   "n_fields": 113,
+   "covered_hours": 109.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 93.6,
+   "history_age_days": 94.0,
    "history_rows": 4843
   }
  }
