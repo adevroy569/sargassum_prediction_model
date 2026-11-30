@@ -1,17 +1,16 @@
 {
- "issued_at": "2026-11-29T17:00:00+00:00",
+ "issued_at": "2026-11-30T00:00:00+00:00",
  "afai_scene_time": "2026-11-28 12:00:00",
- "current_field_time": "2026-11-29 12:00:00",
+ "current_field_time": "2026-11-29 22:00:00",
  "horizon_hours": 120,
  "days": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ],
  "gas_days": [
-  "2026-11-29",
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
@@ -27,71 +26,72 @@
   "2026-12-12",
   "2026-12-13",
   "2026-12-14",
-  "2026-12-15"
+  "2026-12-15",
+  "2026-12-16"
  ],
- "offshore_wet_tonnes": 2113722.3,
- "predicted_stranding_tonnes": 112635.83,
- "predicted_h2s_tonnes": 86.4865,
- "predicted_nh3_tonnes": 27.027,
+ "offshore_wet_tonnes": 1954351.1,
+ "predicted_stranding_tonnes": 95557.42,
+ "predicted_h2s_tonnes": 73.5876,
+ "predicted_nh3_tonnes": 22.9961,
  "worst_segments": [
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 44.23,
+   "kg_per_m": 42.52,
    "risk_tier": "high"
   },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 38.27,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Culebra / Zoni",
-   "seg_id": "CU002",
-   "kg_per_m": 35.78,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 33.6,
+   "kg_per_m": 42.35,
    "risk_tier": "high"
   },
   {
    "name": "Ceiba / Roosevelt Roads",
    "seg_id": "PU096",
-   "kg_per_m": 28.65,
+   "kg_per_m": 39.03,
    "risk_tier": "high"
   },
   {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU058",
-   "kg_per_m": 20.96,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 20.69,
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU108",
+   "kg_per_m": 35.74,
    "risk_tier": "high"
   },
   {
    "name": "Fajardo / Las Cabezas",
    "seg_id": "PU094",
-   "kg_per_m": 17.6,
+   "kg_per_m": 18.85,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 14.85,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 13.51,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU097",
+   "kg_per_m": 11.34,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Vega Baja / Manat\u00ed",
+   "seg_id": "PU073",
+   "kg_per_m": 11.15,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU106",
-   "kg_per_m": 16.64,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Ceiba / Roosevelt Roads",
-   "seg_id": "PU100",
-   "kg_per_m": 11.56,
+   "kg_per_m": 10.5,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 108 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 107,
-   "covered_hours": 103.0,
+   "n_fields": 112,
+   "covered_hours": 108.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 94.7,
+   "history_age_days": 95.0,
    "history_rows": 4857
   }
  }
