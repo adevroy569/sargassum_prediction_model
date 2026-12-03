@@ -1,17 +1,16 @@
 {
- "issued_at": "2026-12-02T15:00:00+00:00",
- "afai_scene_time": "2026-12-01 12:00:00",
- "current_field_time": "2026-12-02 11:00:00",
+ "issued_at": "2026-12-03T17:00:00+00:00",
+ "afai_scene_time": "2026-12-02 12:00:00",
+ "current_field_time": "2026-12-03 14:00:00",
  "horizon_hours": 120,
  "days": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
-  "2026-12-06"
+  "2026-12-06",
+  "2026-12-07"
  ],
  "gas_days": [
-  "2026-12-02",
   "2026-12-03",
   "2026-12-04",
   "2026-12-05",
@@ -27,71 +26,72 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
- "offshore_wet_tonnes": 1701823.8,
- "predicted_stranding_tonnes": 62909.43,
- "predicted_h2s_tonnes": 48.5411,
- "predicted_nh3_tonnes": 15.1691,
+ "offshore_wet_tonnes": 1613603.3,
+ "predicted_stranding_tonnes": 62085.06,
+ "predicted_h2s_tonnes": 48.1633,
+ "predicted_nh3_tonnes": 15.051,
  "worst_segments": [
+  {
+   "name": "Fajardo / Las Cabezas",
+   "seg_id": "PU094",
+   "kg_per_m": 21.44,
+   "risk_tier": "high"
+  },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU027",
-   "kg_per_m": 19.32,
+   "kg_per_m": 20.44,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 13.44,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU028",
-   "kg_per_m": 13.31,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 12.69,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Culebra / Zoni",
-   "seg_id": "CU002",
-   "kg_per_m": 12.12,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU109",
-   "kg_per_m": 11.59,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU060",
-   "kg_per_m": 11.4,
+   "kg_per_m": 20.14,
    "risk_tier": "high"
   },
   {
    "name": "Guayanilla",
    "seg_id": "PU023",
-   "kg_per_m": 10.44,
+   "kg_per_m": 14.65,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 12.3,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU063",
-   "kg_per_m": 10.0,
+   "kg_per_m": 9.94,
    "risk_tier": "high"
   },
   {
-   "name": "Yabucoa",
-   "seg_id": "PU111",
-   "kg_per_m": 9.76,
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 9.41,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Barceloneta / Punta Morillos",
+   "seg_id": "PU068",
+   "kg_per_m": 9.36,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Culebra / Zoni",
+   "seg_id": "CU002",
+   "kg_per_m": 9.24,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU108",
+   "kg_per_m": 8.63,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 105 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 109,
-   "covered_hours": 105.0,
+   "n_fields": 107,
+   "covered_hours": 103.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 97.6,
-   "history_rows": 4885
+   "history_age_days": 98.7,
+   "history_rows": 4899
   }
  }
 }
