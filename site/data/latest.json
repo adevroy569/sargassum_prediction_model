@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-04T09:00:00+00:00",
+ "issued_at": "2026-12-04T20:00:00+00:00",
  "afai_scene_time": "2026-12-03 12:00:00",
- "current_field_time": "2026-12-04 07:00:00",
+ "current_field_time": "2026-12-04 17:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-04",
@@ -30,68 +30,68 @@
   "2026-12-20"
  ],
  "offshore_wet_tonnes": 1564041.4,
- "predicted_stranding_tonnes": 49431.24,
- "predicted_h2s_tonnes": 38.3023,
- "predicted_nh3_tonnes": 11.9695,
+ "predicted_stranding_tonnes": 42541.46,
+ "predicted_h2s_tonnes": 32.8337,
+ "predicted_nh3_tonnes": 10.2605,
  "worst_segments": [
   {
    "name": "Fajardo / Sardinera",
    "seg_id": "PU095",
-   "kg_per_m": 19.26,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 16.78,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 15.57,
+   "kg_per_m": 15.51,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 14.15,
+   "kg_per_m": 12.16,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 12.65,
+   "kg_per_m": 11.7,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 11.41,
    "risk_tier": "high"
   },
   {
    "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU094",
-   "kg_per_m": 10.52,
+   "seg_id": "PU093",
+   "kg_per_m": 10.33,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 8.05,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 8.72,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Guayanilla",
-   "seg_id": "PU023",
-   "kg_per_m": 7.22,
+   "kg_per_m": 6.67,
    "risk_tier": "high"
   },
   {
    "name": "Barceloneta / Punta Morillos",
    "seg_id": "PU069",
-   "kg_per_m": 7.06,
+   "kg_per_m": 6.64,
    "risk_tier": "high"
   },
   {
-   "name": "Vega Baja / Manat\u00ed",
-   "seg_id": "PU073",
-   "kg_per_m": 6.86,
+   "name": "Yabucoa",
+   "seg_id": "PU111",
+   "kg_per_m": 6.47,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU025",
+   "kg_per_m": 6.35,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 99 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 112 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 103,
-   "covered_hours": 99.0,
+   "n_fields": 116,
+   "covered_hours": 112.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 99.4,
-   "history_rows": 4913
+   "history_age_days": 99.8,
+   "history_rows": 4927
   }
  }
 }
