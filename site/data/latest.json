@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-05T11:00:00+00:00",
+ "issued_at": "2026-12-05T20:00:00+00:00",
  "afai_scene_time": "2026-12-04 12:00:00",
- "current_field_time": "2026-12-05 08:00:00",
+ "current_field_time": "2026-12-05 16:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-05",
@@ -30,68 +30,68 @@
   "2026-12-21"
  ],
  "offshore_wet_tonnes": 1595796.1,
- "predicted_stranding_tonnes": 49155.66,
- "predicted_h2s_tonnes": 37.9908,
- "predicted_nh3_tonnes": 11.8721,
+ "predicted_stranding_tonnes": 46013.12,
+ "predicted_h2s_tonnes": 35.6102,
+ "predicted_nh3_tonnes": 11.1282,
  "worst_segments": [
   {
    "name": "Fajardo / Las Cabezas",
    "seg_id": "PU094",
-   "kg_per_m": 20.53,
+   "kg_per_m": 28.66,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 11.84,
+   "kg_per_m": 11.0,
    "risk_tier": "high"
   },
   {
    "name": "Ceiba / Roosevelt Roads",
    "seg_id": "PU097",
-   "kg_per_m": 11.83,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 11.31,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Fajardo / Sardinera",
-   "seg_id": "PU095",
-   "kg_per_m": 9.91,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 9.56,
+   "kg_per_m": 10.54,
    "risk_tier": "high"
   },
   {
    "name": "Culebra / Zoni",
    "seg_id": "CU002",
-   "kg_per_m": 8.64,
+   "kg_per_m": 9.21,
    "risk_tier": "high"
   },
   {
    "name": "Vega Baja / Manat\u00ed",
    "seg_id": "PU073",
-   "kg_per_m": 8.31,
+   "kg_per_m": 9.04,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 8.45,
    "risk_tier": "high"
   },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 7.95,
+   "kg_per_m": 7.65,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 6.86,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU096",
+   "kg_per_m": 6.57,
    "risk_tier": "high"
   },
   {
    "name": "Guayanilla",
-   "seg_id": "PU024",
-   "kg_per_m": 7.17,
+   "seg_id": "PU023",
+   "kg_per_m": 6.13,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 109 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 112 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 113,
-   "covered_hours": 109.0,
+   "n_fields": 116,
+   "covered_hours": 112.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 100.5,
-   "history_rows": 4927
+   "history_age_days": 100.8,
+   "history_rows": 4941
   }
  }
 }
