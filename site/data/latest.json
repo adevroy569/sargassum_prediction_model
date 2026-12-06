@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-06T11:00:00+00:00",
+ "issued_at": "2026-12-06T20:00:00+00:00",
  "afai_scene_time": "2026-12-05 12:00:00",
- "current_field_time": "2026-12-06 06:00:00",
+ "current_field_time": "2026-12-06 17:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-06",
@@ -30,68 +30,68 @@
   "2026-12-22"
  ],
  "offshore_wet_tonnes": 953146.6,
- "predicted_stranding_tonnes": 31035.11,
- "predicted_h2s_tonnes": 24.0702,
- "predicted_nh3_tonnes": 7.5219,
+ "predicted_stranding_tonnes": 30260.71,
+ "predicted_h2s_tonnes": 23.3759,
+ "predicted_nh3_tonnes": 7.305,
  "worst_segments": [
   {
    "name": "Fajardo / Las Cabezas",
    "seg_id": "PU094",
-   "kg_per_m": 21.91,
+   "kg_per_m": 29.61,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 13.4,
+   "kg_per_m": 10.81,
    "risk_tier": "high"
   },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 9.43,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 8.98,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU093",
-   "kg_per_m": 7.84,
+   "kg_per_m": 10.68,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 6.9,
+   "kg_per_m": 8.38,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU108",
+   "kg_per_m": 7.8,
    "risk_tier": "high"
   },
   {
    "name": "Guayanilla",
    "seg_id": "PU023",
-   "kg_per_m": 5.96,
+   "kg_per_m": 6.4,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 4.0,
+   "name": "Cabo Rojo / El Combate",
+   "seg_id": "PU036",
+   "kg_per_m": 4.29,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU025",
-   "kg_per_m": 3.84,
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU107",
+   "kg_per_m": 4.1,
    "risk_tier": "high"
   },
   {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU058",
-   "kg_per_m": 2.81,
+   "name": "Naguabo",
+   "seg_id": "PU104",
+   "kg_per_m": 3.34,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU096",
+   "kg_per_m": 3.0,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 97 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 112 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 101,
-   "covered_hours": 97.0,
+   "n_fields": 116,
+   "covered_hours": 112.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 101.5,
+   "history_age_days": 101.8,
    "history_rows": 4955
   }
  }
