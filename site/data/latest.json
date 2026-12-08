@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-08T04:00:00+00:00",
+ "issued_at": "2026-12-08T18:00:00+00:00",
  "afai_scene_time": "2026-12-07 12:00:00",
- "current_field_time": "2026-12-08 01:00:00",
+ "current_field_time": "2026-12-08 13:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-08",
@@ -29,69 +29,69 @@
   "2026-12-23",
   "2026-12-24"
  ],
- "offshore_wet_tonnes": 718368.1,
- "predicted_stranding_tonnes": 18478.0,
- "predicted_h2s_tonnes": 14.2695,
- "predicted_nh3_tonnes": 4.4592,
+ "offshore_wet_tonnes": 842754.1,
+ "predicted_stranding_tonnes": 28646.79,
+ "predicted_h2s_tonnes": 22.2076,
+ "predicted_nh3_tonnes": 6.9399,
  "worst_segments": [
+  {
+   "name": "Fajardo / Las Cabezas",
+   "seg_id": "PU094",
+   "kg_per_m": 20.33,
+   "risk_tier": "high"
+  },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 11.55,
+   "kg_per_m": 15.91,
    "risk_tier": "high"
   },
   {
    "name": "Fajardo / Las Cabezas",
    "seg_id": "PU093",
-   "kg_per_m": 8.04,
+   "kg_per_m": 12.17,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 5.9,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU028",
-   "kg_per_m": 5.34,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU106",
-   "kg_per_m": 5.29,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Maunabo / Punta Tuna",
-   "seg_id": "PU113",
-   "kg_per_m": 4.27,
+   "kg_per_m": 9.69,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 4.18,
+   "kg_per_m": 7.08,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Fajardo / Sardinera",
+   "seg_id": "PU095",
+   "kg_per_m": 6.53,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Maunabo / Punta Tuna",
+   "seg_id": "PU113",
+   "kg_per_m": 4.54,
+   "risk_tier": "high"
+  },
+  {
+   "name": "R\u00edo Grande",
+   "seg_id": "PU089",
+   "kg_per_m": 4.33,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU106",
+   "kg_per_m": 3.74,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 4.07,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU094",
-   "kg_per_m": 4.05,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Guayanilla",
-   "seg_id": "PU023",
-   "kg_per_m": 2.76,
+   "seg_id": "PU028",
+   "kg_per_m": 3.46,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 104 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 102 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 108,
-   "covered_hours": 104.0,
+   "n_fields": 106,
+   "covered_hours": 102.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 103.2,
-   "history_rows": 4969
+   "history_age_days": 103.8,
+   "history_rows": 4983
   }
  }
 }
