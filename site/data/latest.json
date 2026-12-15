@@ -1,17 +1,16 @@
 {
- "issued_at": "2026-12-14T13:00:00+00:00",
- "afai_scene_time": "2026-12-12 12:00:00",
- "current_field_time": "2026-12-13 05:00:00",
+ "issued_at": "2026-12-15T11:00:00+00:00",
+ "afai_scene_time": "2026-12-14 12:00:00",
+ "current_field_time": "2026-12-15 09:00:00",
  "horizon_hours": 120,
  "days": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-19"
  ],
  "gas_days": [
-  "2026-12-14",
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
@@ -27,71 +26,72 @@
   "2026-12-27",
   "2026-12-28",
   "2026-12-29",
-  "2026-12-30"
+  "2026-12-30",
+  "2026-12-31"
  ],
- "offshore_wet_tonnes": 1770013.8,
- "predicted_stranding_tonnes": 67930.56,
- "predicted_h2s_tonnes": 52.9244,
- "predicted_nh3_tonnes": 16.5389,
+ "offshore_wet_tonnes": 1608167.4,
+ "predicted_stranding_tonnes": 46336.45,
+ "predicted_h2s_tonnes": 36.2263,
+ "predicted_nh3_tonnes": 11.3207,
  "worst_segments": [
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 31.06,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU094",
-   "kg_per_m": 27.58,
+   "kg_per_m": 20.92,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 22.8,
+   "kg_per_m": 19.53,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU096",
+   "kg_per_m": 15.38,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 11.24,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 10.26,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 14.08,
+   "kg_per_m": 9.87,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 11.72,
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU098",
+   "kg_per_m": 7.9,
    "risk_tier": "high"
   },
   {
    "name": "Quebradillas",
    "seg_id": "PU059",
-   "kg_per_m": 11.62,
+   "kg_per_m": 7.7,
    "risk_tier": "high"
   },
   {
-   "name": "Cabo Rojo / El Combate",
-   "seg_id": "PU036",
-   "kg_per_m": 11.3,
+   "name": "Arecibo",
+   "seg_id": "PU063",
+   "kg_per_m": 7.34,
    "risk_tier": "high"
   },
   {
-   "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU093",
-   "kg_per_m": 10.52,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Naguabo",
-   "seg_id": "PU104",
-   "kg_per_m": 10.28,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Maunabo / Punta Tuna",
-   "seg_id": "PU113",
-   "kg_per_m": 7.43,
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 6.61,
    "risk_tier": "high"
   }
  ],
@@ -100,13 +100,13 @@
  "nh3_kg_per_tonne_wet": 0.25,
  "flux_above_literature_fraction": 0.0,
  "model": {
-  "n_train": 1857,
-  "n_test": 465,
-  "mae_log": 0.67271843606398,
-  "r2_log": -0.08240956304632596,
-  "mae_kg_per_m": 2.941438065501413,
+  "n_train": 2273,
+  "n_test": 569,
+  "mae_log": 0.6310383925392546,
+  "r2_log": -0.001061398162812477,
+  "mae_kg_per_m": 2.663535131753446,
   "median_obs_kg_per_m": 0.0,
-  "trained_at": "2026-12-07T20:16:57.762519+00:00",
+  "trained_at": "2026-12-15T02:43:03.576376+00:00",
   "features": [
    "biomass_t_domain",
    "biomass_t_domain_lag1w",
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 107 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 109 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 111,
-   "covered_hours": 107.0,
+   "n_fields": 113,
+   "covered_hours": 109.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 109.5,
+   "history_age_days": 110.5,
    "history_rows": 5053
   }
  }
