@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-16T05:00:00+00:00",
+ "issued_at": "2026-12-16T17:00:00+00:00",
  "afai_scene_time": "2026-12-15 12:00:00",
- "current_field_time": "2026-12-16 04:00:00",
+ "current_field_time": "2026-12-16 14:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-16",
@@ -30,68 +30,68 @@
   "2027-01-01"
  ],
  "offshore_wet_tonnes": 1318882.0,
- "predicted_stranding_tonnes": 39661.31,
- "predicted_h2s_tonnes": 30.7173,
- "predicted_nh3_tonnes": 9.5992,
+ "predicted_stranding_tonnes": 41607.11,
+ "predicted_h2s_tonnes": 32.126,
+ "predicted_nh3_tonnes": 10.0394,
  "worst_segments": [
   {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU109",
-   "kg_per_m": 16.95,
-   "risk_tier": "high"
-  },
-  {
    "name": "Yabucoa",
-   "seg_id": "PU111",
-   "kg_per_m": 12.39,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 7.99,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 7.95,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU057",
-   "kg_per_m": 7.92,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Ceiba / Roosevelt Roads",
-   "seg_id": "PU100",
-   "kg_per_m": 7.86,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Cabo Rojo / El Combate",
-   "seg_id": "PU036",
-   "kg_per_m": 7.26,
+   "seg_id": "PU110",
+   "kg_per_m": 14.9,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 6.41,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Yabucoa",
-   "seg_id": "PU110",
-   "kg_per_m": 5.61,
+   "kg_per_m": 10.59,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU063",
-   "kg_per_m": 5.19,
+   "kg_per_m": 9.9,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 9.46,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 7.4,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Yabucoa",
+   "seg_id": "PU111",
+   "kg_per_m": 6.83,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Vieques / Punta Este",
+   "seg_id": "VI006",
+   "kg_per_m": 5.85,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU109",
+   "kg_per_m": 5.67,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Ceiba / Roosevelt Roads",
+   "seg_id": "PU100",
+   "kg_per_m": 5.64,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Barceloneta / Punta Morillos",
+   "seg_id": "PU067",
+   "kg_per_m": 5.31,
    "risk_tier": "high"
   }
  ],
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 111.2,
-   "history_rows": 5067
+   "history_age_days": 111.7,
+   "history_rows": 5081
   }
  }
 }
