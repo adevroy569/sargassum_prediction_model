@@ -1,5 +1,5 @@
 {
- "issued_at": "2026-12-18T09:00:00+00:00",
+ "issued_at": "2026-12-18T17:00:00+00:00",
  "afai_scene_time": "2026-12-17 12:00:00",
  "current_field_time": "2026-12-17 21:00:00",
  "horizon_hours": 120,
@@ -30,68 +30,68 @@
   "2027-01-03"
  ],
  "offshore_wet_tonnes": 1834654.3,
- "predicted_stranding_tonnes": 33889.76,
- "predicted_h2s_tonnes": 25.7547,
- "predicted_nh3_tonnes": 8.0483,
+ "predicted_stranding_tonnes": 37550.13,
+ "predicted_h2s_tonnes": 28.6508,
+ "predicted_nh3_tonnes": 8.9534,
  "worst_segments": [
-  {
-   "name": "Fajardo / Las Cabezas",
-   "seg_id": "PU094",
-   "kg_per_m": 14.64,
-   "risk_tier": "high"
-  },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 12.65,
+   "kg_per_m": 16.38,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 12.22,
+   "kg_per_m": 16.19,
    "risk_tier": "high"
   },
   {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 10.02,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 8.55,
+   "name": "Fajardo / Las Cabezas",
+   "seg_id": "PU094",
+   "kg_per_m": 13.02,
    "risk_tier": "high"
   },
   {
    "name": "Vieques / Punta Este",
    "seg_id": "VI008",
-   "kg_per_m": 7.51,
+   "kg_per_m": 11.69,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU108",
+   "kg_per_m": 11.15,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU107",
-   "kg_per_m": 7.3,
+   "kg_per_m": 6.76,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU106",
-   "kg_per_m": 5.55,
+   "kg_per_m": 5.64,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU028",
-   "kg_per_m": 4.54,
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 5.56,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Maunabo / Punta Tuna",
+   "seg_id": "PU113",
+   "kg_per_m": 5.54,
    "risk_tier": "high"
   },
   {
    "name": "Vieques / Sun Bay",
    "seg_id": "VI013",
-   "kg_per_m": 4.3,
+   "kg_per_m": 4.52,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 99 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 103,
-   "covered_hours": 99.0,
+   "n_fields": 107,
+   "covered_hours": 103.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 113.4,
+   "history_age_days": 113.7,
    "history_rows": 5109
   }
  }
