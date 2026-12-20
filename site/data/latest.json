@@ -1,5 +1,5 @@
 {
- "issued_at": "2026-12-20T17:00:00+00:00",
+ "issued_at": "2026-12-20T21:00:00+00:00",
  "afai_scene_time": "2026-12-19 12:00:00",
  "current_field_time": "2026-12-18 18:00:00",
  "horizon_hours": 120,
@@ -30,68 +30,68 @@
   "2027-01-05"
  ],
  "offshore_wet_tonnes": 1458149.6,
- "predicted_stranding_tonnes": 34671.76,
- "predicted_h2s_tonnes": 26.6488,
- "predicted_nh3_tonnes": 8.3277,
+ "predicted_stranding_tonnes": 31030.24,
+ "predicted_h2s_tonnes": 23.7782,
+ "predicted_nh3_tonnes": 7.4307,
  "worst_segments": [
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 22.62,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 14.24,
+   "kg_per_m": 23.74,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 13.32,
+   "kg_per_m": 12.96,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
-   "seg_id": "PU106",
-   "kg_per_m": 7.98,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Vieques / Esperanza",
-   "seg_id": "VI015",
-   "kg_per_m": 7.49,
+   "seg_id": "PU108",
+   "kg_per_m": 12.68,
    "risk_tier": "high"
   },
   {
    "name": "Quebradillas",
    "seg_id": "PU059",
-   "kg_per_m": 7.0,
+   "kg_per_m": 8.14,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU106",
+   "kg_per_m": 5.76,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU027",
-   "kg_per_m": 6.88,
+   "kg_per_m": 5.59,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 5.67,
+   "kg_per_m": 4.32,
    "risk_tier": "high"
   },
   {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU107",
-   "kg_per_m": 4.06,
+   "name": "Vieques / Esperanza",
+   "seg_id": "VI015",
+   "kg_per_m": 3.97,
    "risk_tier": "high"
   },
   {
    "name": "Vieques / Sun Bay",
    "seg_id": "VI013",
-   "kg_per_m": 3.8,
+   "kg_per_m": 3.92,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 3.86,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 111 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 107,
-   "covered_hours": 103.0,
+   "n_fields": 115,
+   "covered_hours": 111.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 115.7,
+   "history_age_days": 115.9,
    "history_rows": 5137
   }
  }
