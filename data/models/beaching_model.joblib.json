@@ -36,20 +36,20 @@
     "MJ1",
     "MJ2",
     "MJ3",
-    "MJ4",
     "ML1",
     "ML2",
-    "ML3"
+    "ML3",
+    "SC"
   ],
   "physical_scale": 0.02,
   "metrics": {
-    "n_train": 2273,
-    "n_test": 569,
-    "mae_log": 0.6310383925392546,
-    "r2_log": -0.001061398162812477,
-    "mae_kg_per_m": 2.663535131753446,
+    "n_train": 2267,
+    "n_test": 567,
+    "mae_log": 0.7753975522486514,
+    "r2_log": -0.20477516159010878,
+    "mae_kg_per_m": 3.6354330337456084,
     "median_obs_kg_per_m": 0.0,
-    "trained_at": "2026-12-15T02:43:03.576376+00:00",
+    "trained_at": "2026-12-21T16:14:11.757193+00:00",
     "features": [
       "biomass_t_domain",
       "biomass_t_domain_lag1w",
