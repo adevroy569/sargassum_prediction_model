@@ -1,5 +1,5 @@
 {
- "issued_at": "2026-12-22T06:00:00+00:00",
+ "issued_at": "2026-12-22T16:00:00+00:00",
  "afai_scene_time": "2026-12-21 12:00:00",
  "current_field_time": "2026-12-21 11:00:00",
  "horizon_hours": 120,
@@ -30,68 +30,68 @@
   "2027-01-07"
  ],
  "offshore_wet_tonnes": 1347477.5,
- "predicted_stranding_tonnes": 40662.25,
- "predicted_h2s_tonnes": 30.8281,
- "predicted_nh3_tonnes": 9.6338,
+ "predicted_stranding_tonnes": 20929.01,
+ "predicted_h2s_tonnes": 16.0956,
+ "predicted_nh3_tonnes": 5.0299,
  "worst_segments": [
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 16.77,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU058",
-   "kg_per_m": 14.11,
+   "kg_per_m": 13.21,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 12.22,
+   "kg_per_m": 8.02,
    "risk_tier": "high"
   },
   {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 9.1,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Arecibo",
-   "seg_id": "PU064",
-   "kg_per_m": 8.62,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Arecibo",
-   "seg_id": "PU063",
-   "kg_per_m": 6.58,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Aguadilla / Crash Boat",
-   "seg_id": "PU056",
-   "kg_per_m": 6.32,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU057",
-   "kg_per_m": 5.85,
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 7.39,
    "risk_tier": "high"
   },
   {
    "name": "Guayanilla",
    "seg_id": "PU023",
-   "kg_per_m": 4.73,
+   "kg_per_m": 3.49,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Guayanilla",
+   "seg_id": "PU024",
+   "kg_per_m": 3.3,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 3.09,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Isla Verde / Carolina",
+   "seg_id": "PU084",
+   "kg_per_m": 2.98,
    "risk_tier": "high"
   },
   {
    "name": "Barceloneta / Punta Morillos",
-   "seg_id": "PU067",
-   "kg_per_m": 4.66,
+   "seg_id": "PU068",
+   "kg_per_m": 2.7,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Vega Baja / Manat\u00ed",
+   "seg_id": "PU073",
+   "kg_per_m": 2.58,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Isabela / Jobos",
+   "seg_id": "PU057",
+   "kg_per_m": 2.58,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 102 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 104 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 106,
-   "covered_hours": 102.0,
+   "n_fields": 108,
+   "covered_hours": 104.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 117.2,
-   "history_rows": 5151
+   "history_age_days": 117.7,
+   "history_rows": 5165
   }
  }
 }
