@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-25T10:00:00+00:00",
+ "issued_at": "2026-12-25T18:00:00+00:00",
  "afai_scene_time": "2026-12-24 12:00:00",
- "current_field_time": "2026-12-25 04:00:00",
+ "current_field_time": "2026-12-25 09:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-25",
@@ -30,68 +30,68 @@
   "2027-01-10"
  ],
  "offshore_wet_tonnes": 1091708.7,
- "predicted_stranding_tonnes": 20911.27,
- "predicted_h2s_tonnes": 16.2213,
- "predicted_nh3_tonnes": 5.0692,
+ "predicted_stranding_tonnes": 22741.76,
+ "predicted_h2s_tonnes": 17.6219,
+ "predicted_nh3_tonnes": 5.5069,
  "worst_segments": [
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 11.55,
-   "risk_tier": "high"
-  },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 10.39,
+   "kg_per_m": 12.78,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 11.08,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 6.41,
+   "kg_per_m": 6.65,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU063",
-   "kg_per_m": 4.11,
+   "kg_per_m": 5.8,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 3.94,
+   "kg_per_m": 5.31,
    "risk_tier": "high"
   },
   {
-   "name": "Isla Verde / Carolina",
-   "seg_id": "PU084",
-   "kg_per_m": 2.94,
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 3.52,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Cabo Rojo / El Combate",
+   "seg_id": "PU036",
+   "kg_per_m": 3.07,
    "risk_tier": "high"
   },
   {
    "name": "Quebradillas",
    "seg_id": "PU060",
-   "kg_per_m": 2.91,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Lo\u00edza / Pi\u00f1ones",
-   "seg_id": "PU086",
-   "kg_per_m": 2.86,
+   "kg_per_m": 2.77,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU064",
-   "kg_per_m": 2.67,
+   "kg_per_m": 2.72,
    "risk_tier": "high"
   },
   {
-   "name": "San Juan / Condado",
-   "seg_id": "PU082",
-   "kg_per_m": 2.4,
+   "name": "Isla Verde / Carolina",
+   "seg_id": "PU084",
+   "kg_per_m": 2.63,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 98 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 102 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 102,
-   "covered_hours": 98.0,
+   "n_fields": 106,
+   "covered_hours": 102.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 120.4,
+   "history_age_days": 120.8,
    "history_rows": 5207
   }
  }
