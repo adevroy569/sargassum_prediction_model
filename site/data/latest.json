@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-25T01:00:00+00:00",
+ "issued_at": "2026-12-25T10:00:00+00:00",
  "afai_scene_time": "2026-12-24 12:00:00",
- "current_field_time": "2026-12-24 11:00:00",
+ "current_field_time": "2026-12-25 04:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-25",
@@ -29,69 +29,69 @@
   "2027-01-09",
   "2027-01-10"
  ],
- "offshore_wet_tonnes": 1178698.9,
- "predicted_stranding_tonnes": 20359.09,
- "predicted_h2s_tonnes": 15.7562,
- "predicted_nh3_tonnes": 4.9238,
+ "offshore_wet_tonnes": 1091708.7,
+ "predicted_stranding_tonnes": 20911.27,
+ "predicted_h2s_tonnes": 16.2213,
+ "predicted_nh3_tonnes": 5.0692,
  "worst_segments": [
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 11.55,
+   "risk_tier": "high"
+  },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 10.59,
+   "kg_per_m": 10.39,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 6.03,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 4.88,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU061",
-   "kg_per_m": 4.03,
+   "kg_per_m": 6.41,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU063",
-   "kg_per_m": 3.82,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Lo\u00edza / Pi\u00f1ones",
-   "seg_id": "PU086",
-   "kg_per_m": 3.74,
+   "kg_per_m": 4.11,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 3.27,
+   "kg_per_m": 3.94,
    "risk_tier": "high"
   },
   {
    "name": "Isla Verde / Carolina",
    "seg_id": "PU084",
-   "kg_per_m": 2.97,
+   "kg_per_m": 2.94,
    "risk_tier": "high"
   },
   {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 2.66,
+   "name": "Quebradillas",
+   "seg_id": "PU060",
+   "kg_per_m": 2.91,
    "risk_tier": "high"
   },
   {
-   "name": "Barceloneta / Punta Morillos",
-   "seg_id": "PU068",
-   "kg_per_m": 2.49,
+   "name": "Lo\u00edza / Pi\u00f1ones",
+   "seg_id": "PU086",
+   "kg_per_m": 2.86,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Arecibo",
+   "seg_id": "PU064",
+   "kg_per_m": 2.67,
+   "risk_tier": "high"
+  },
+  {
+   "name": "San Juan / Condado",
+   "seg_id": "PU082",
+   "kg_per_m": 2.4,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 107 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 98 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 111,
-   "covered_hours": 107.0,
+   "n_fields": 102,
+   "covered_hours": 98.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 120.0,
-   "history_rows": 5193
+   "history_age_days": 120.4,
+   "history_rows": 5207
   }
  }
 }
