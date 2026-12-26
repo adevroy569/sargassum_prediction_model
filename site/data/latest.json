@@ -1,17 +1,16 @@
 {
- "issued_at": "2026-12-25T18:00:00+00:00",
- "afai_scene_time": "2026-12-24 12:00:00",
+ "issued_at": "2026-12-26T01:00:00+00:00",
+ "afai_scene_time": "2026-12-25 12:00:00",
  "current_field_time": "2026-12-25 09:00:00",
  "horizon_hours": 120,
  "days": [
-  "2026-12-25",
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ],
  "gas_days": [
-  "2026-12-25",
   "2026-12-26",
   "2026-12-27",
   "2026-12-28",
@@ -27,72 +26,73 @@
   "2027-01-07",
   "2027-01-08",
   "2027-01-09",
-  "2027-01-10"
+  "2027-01-10",
+  "2027-01-11"
  ],
- "offshore_wet_tonnes": 1091708.7,
- "predicted_stranding_tonnes": 22741.76,
- "predicted_h2s_tonnes": 17.6219,
- "predicted_nh3_tonnes": 5.5069,
+ "offshore_wet_tonnes": 850979.5,
+ "predicted_stranding_tonnes": 15323.02,
+ "predicted_h2s_tonnes": 11.9052,
+ "predicted_nh3_tonnes": 3.7204,
  "worst_segments": [
   {
-   "name": "Yabucoa",
-   "seg_id": "PU111",
-   "kg_per_m": 12.78,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 11.08,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU058",
-   "kg_per_m": 6.65,
+   "name": "Maunabo / Punta Tuna",
+   "seg_id": "PU113",
+   "kg_per_m": 5.78,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU063",
-   "kg_per_m": 5.8,
+   "kg_per_m": 4.22,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 5.31,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU059",
-   "kg_per_m": 3.52,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Cabo Rojo / El Combate",
-   "seg_id": "PU036",
-   "kg_per_m": 3.07,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU060",
-   "kg_per_m": 2.77,
+   "kg_per_m": 3.78,
    "risk_tier": "high"
   },
   {
    "name": "Arecibo",
    "seg_id": "PU064",
-   "kg_per_m": 2.72,
+   "kg_per_m": 3.37,
    "risk_tier": "high"
   },
   {
-   "name": "Isla Verde / Carolina",
-   "seg_id": "PU084",
-   "kg_per_m": 2.63,
+   "name": "Quebradillas",
+   "seg_id": "PU059",
+   "kg_per_m": 3.26,
    "risk_tier": "high"
+  },
+  {
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 3.03,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU109",
+   "kg_per_m": 2.71,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Yabucoa",
+   "seg_id": "PU111",
+   "kg_per_m": 2.56,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Quebradillas",
+   "seg_id": "PU060",
+   "kg_per_m": 2.29,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 1.93,
+   "risk_tier": "moderate"
   }
  ],
  "calibration_scale": 0.02,
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 102 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 107 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 106,
-   "covered_hours": 102.0,
+   "n_fields": 111,
+   "covered_hours": 107.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 120.8,
+   "history_age_days": 121.0,
    "history_rows": 5207
   }
  }
