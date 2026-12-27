@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-27T05:00:00+00:00",
+ "issued_at": "2026-12-27T13:00:00+00:00",
  "afai_scene_time": "2026-12-26 12:00:00",
- "current_field_time": "2026-12-27 02:00:00",
+ "current_field_time": "2026-12-27 11:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-27",
@@ -30,68 +30,68 @@
   "2027-01-12"
  ],
  "offshore_wet_tonnes": 760003.7,
- "predicted_stranding_tonnes": 10053.86,
- "predicted_h2s_tonnes": 7.8796,
- "predicted_nh3_tonnes": 2.4624,
+ "predicted_stranding_tonnes": 20912.22,
+ "predicted_h2s_tonnes": 16.2372,
+ "predicted_nh3_tonnes": 5.0741,
  "worst_segments": [
+  {
+   "name": "Maunabo / Punta Tuna",
+   "seg_id": "PU113",
+   "kg_per_m": 12.96,
+   "risk_tier": "high"
+  },
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 15.26,
+   "kg_per_m": 12.87,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 7.19,
+   "kg_per_m": 9.16,
    "risk_tier": "high"
   },
   {
-   "name": "Maunabo / Punta Tuna",
-   "seg_id": "PU113",
-   "kg_per_m": 3.86,
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 7.85,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Yabucoa",
+   "seg_id": "PU110",
+   "kg_per_m": 6.13,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
+   "kg_per_m": 5.53,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 3.44,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Vieques / Esperanza",
-   "seg_id": "VI015",
-   "kg_per_m": 2.57,
+   "kg_per_m": 4.48,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU107",
-   "kg_per_m": 2.24,
+   "kg_per_m": 4.11,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Cabo Rojo / El Combate",
+   "seg_id": "PU036",
+   "kg_per_m": 3.37,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU106",
-   "kg_per_m": 1.16,
-   "risk_tier": "moderate"
-  },
-  {
-   "name": "Yabucoa",
-   "seg_id": "PU110",
-   "kg_per_m": 1.06,
-   "risk_tier": "moderate"
-  },
-  {
-   "name": "Naguabo",
-   "seg_id": "PU104",
-   "kg_per_m": 0.98,
-   "risk_tier": "moderate"
-  },
-  {
-   "name": "Vieques / Esperanza",
-   "seg_id": "VI014",
-   "kg_per_m": 0.86,
+   "kg_per_m": 1.96,
    "risk_tier": "moderate"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 107 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 107,
-   "covered_hours": 103.0,
+   "n_fields": 111,
+   "covered_hours": 107.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,8 +191,8 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 122.2,
-   "history_rows": 5221
+   "history_age_days": 122.5,
+   "history_rows": 5235
   }
  }
 }
