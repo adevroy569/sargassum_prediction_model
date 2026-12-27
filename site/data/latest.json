@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-27T13:00:00+00:00",
+ "issued_at": "2026-12-27T19:00:00+00:00",
  "afai_scene_time": "2026-12-26 12:00:00",
- "current_field_time": "2026-12-27 11:00:00",
+ "current_field_time": "2026-12-27 15:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-27",
@@ -30,69 +30,69 @@
   "2027-01-12"
  ],
  "offshore_wet_tonnes": 760003.7,
- "predicted_stranding_tonnes": 20912.22,
- "predicted_h2s_tonnes": 16.2372,
- "predicted_nh3_tonnes": 5.0741,
+ "predicted_stranding_tonnes": 20596.44,
+ "predicted_h2s_tonnes": 16.026,
+ "predicted_nh3_tonnes": 5.0081,
  "worst_segments": [
   {
    "name": "Maunabo / Punta Tuna",
    "seg_id": "PU113",
-   "kg_per_m": 12.96,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Yabucoa",
-   "seg_id": "PU111",
-   "kg_per_m": 12.87,
+   "kg_per_m": 12.78,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 9.16,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 7.85,
+   "kg_per_m": 11.71,
    "risk_tier": "high"
   },
   {
    "name": "Yabucoa",
-   "seg_id": "PU110",
-   "kg_per_m": 6.13,
+   "seg_id": "PU111",
+   "kg_per_m": 11.01,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 5.53,
+   "kg_per_m": 6.93,
    "risk_tier": "high"
   },
   {
-   "name": "Humacao / Punta Santiago",
-   "seg_id": "PU108",
-   "kg_per_m": 4.48,
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU027",
+   "kg_per_m": 6.35,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU107",
-   "kg_per_m": 4.11,
+   "kg_per_m": 4.58,
    "risk_tier": "high"
   },
   {
-   "name": "Cabo Rojo / El Combate",
-   "seg_id": "PU036",
-   "kg_per_m": 3.37,
+   "name": "Yabucoa",
+   "seg_id": "PU110",
+   "kg_per_m": 4.46,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU108",
+   "kg_per_m": 3.52,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Yabucoa",
+   "seg_id": "PU112",
+   "kg_per_m": 2.79,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU106",
-   "kg_per_m": 1.96,
-   "risk_tier": "moderate"
+   "kg_per_m": 2.21,
+   "risk_tier": "high"
   }
  ],
  "calibration_scale": 0.02,
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 107 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 101 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 111,
-   "covered_hours": 107.0,
+   "n_fields": 105,
+   "covered_hours": 101.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 122.5,
+   "history_age_days": 122.8,
    "history_rows": 5235
   }
  }
