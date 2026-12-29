@@ -1,7 +1,7 @@
 {
- "issued_at": "2026-12-29T17:00:00+00:00",
+ "issued_at": "2026-12-29T23:00:00+00:00",
  "afai_scene_time": "2026-12-28 12:00:00",
- "current_field_time": "2026-12-29 13:00:00",
+ "current_field_time": "2026-12-29 20:00:00",
  "horizon_hours": 120,
  "days": [
   "2026-12-29",
@@ -30,68 +30,68 @@
   "2027-01-14"
  ],
  "offshore_wet_tonnes": 873329.1,
- "predicted_stranding_tonnes": 11572.21,
- "predicted_h2s_tonnes": 9.0485,
- "predicted_nh3_tonnes": 2.8277,
+ "predicted_stranding_tonnes": 10610.36,
+ "predicted_h2s_tonnes": 8.2257,
+ "predicted_nh3_tonnes": 2.5705,
  "worst_segments": [
   {
    "name": "Yabucoa",
    "seg_id": "PU111",
-   "kg_per_m": 6.83,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Gu\u00e1nica",
-   "seg_id": "PU027",
-   "kg_per_m": 6.48,
+   "kg_per_m": 7.01,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU109",
-   "kg_per_m": 5.02,
+   "kg_per_m": 4.67,
    "risk_tier": "high"
   },
   {
    "name": "Humacao / Punta Santiago",
    "seg_id": "PU108",
-   "kg_per_m": 4.47,
+   "kg_per_m": 3.96,
    "risk_tier": "high"
   },
   {
    "name": "Gu\u00e1nica",
    "seg_id": "PU028",
-   "kg_per_m": 3.26,
+   "kg_per_m": 3.24,
    "risk_tier": "high"
   },
   {
-   "name": "Maunabo / Punta Tuna",
-   "seg_id": "PU114",
-   "kg_per_m": 2.29,
+   "name": "Isabela / Jobos",
+   "seg_id": "PU058",
+   "kg_per_m": 2.89,
    "risk_tier": "high"
   },
   {
-   "name": "Arroyo",
-   "seg_id": "PU001",
-   "kg_per_m": 1.91,
-   "risk_tier": "moderate"
+   "name": "Yabucoa",
+   "seg_id": "PU112",
+   "kg_per_m": 2.14,
+   "risk_tier": "high"
   },
   {
    "name": "Maunabo / Punta Tuna",
    "seg_id": "PU113",
-   "kg_per_m": 1.85,
+   "kg_per_m": 1.91,
+   "risk_tier": "moderate"
+  },
+  {
+   "name": "Patillas",
+   "seg_id": "PU000",
+   "kg_per_m": 1.7,
+   "risk_tier": "moderate"
+  },
+  {
+   "name": "Humacao / Punta Santiago",
+   "seg_id": "PU107",
+   "kg_per_m": 1.42,
    "risk_tier": "moderate"
   },
   {
    "name": "Yabucoa",
    "seg_id": "PU110",
-   "kg_per_m": 1.44,
-   "risk_tier": "moderate"
-  },
-  {
-   "name": "Guayanilla",
-   "seg_id": "PU024",
-   "kg_per_m": 1.4,
+   "kg_per_m": 1.42,
    "risk_tier": "moderate"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 109 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 107,
-   "covered_hours": 103.0,
+   "n_fields": 113,
+   "covered_hours": 109.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 124.7,
+   "history_age_days": 125.0,
    "history_rows": 5263
   }
  }
