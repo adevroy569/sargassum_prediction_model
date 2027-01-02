@@ -1,17 +1,16 @@
 {
- "issued_at": "2027-01-01T23:00:00+00:00",
- "afai_scene_time": "2026-12-31 12:00:00",
- "current_field_time": "2027-01-01 20:00:00",
+ "issued_at": "2027-01-02T05:00:00+00:00",
+ "afai_scene_time": "2027-01-01 12:00:00",
+ "current_field_time": "2027-01-02 02:00:00",
  "horizon_hours": 120,
  "days": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
-  "2027-01-05"
+  "2027-01-05",
+  "2027-01-06"
  ],
  "gas_days": [
-  "2027-01-01",
   "2027-01-02",
   "2027-01-03",
   "2027-01-04",
@@ -27,71 +26,72 @@
   "2027-01-14",
   "2027-01-15",
   "2027-01-16",
-  "2027-01-17"
+  "2027-01-17",
+  "2027-01-18"
  ],
- "offshore_wet_tonnes": 840857.2,
- "predicted_stranding_tonnes": 15547.13,
- "predicted_h2s_tonnes": 11.9091,
- "predicted_nh3_tonnes": 3.7216,
+ "offshore_wet_tonnes": 780308.5,
+ "predicted_stranding_tonnes": 16541.0,
+ "predicted_h2s_tonnes": 12.6307,
+ "predicted_nh3_tonnes": 3.9471,
  "worst_segments": [
   {
    "name": "Quebradillas",
    "seg_id": "PU059",
-   "kg_per_m": 9.03,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Barceloneta / Punta Morillos",
-   "seg_id": "PU068",
-   "kg_per_m": 5.04,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Quebradillas",
-   "seg_id": "PU060",
-   "kg_per_m": 5.03,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Vega Baja / Manat\u00ed",
-   "seg_id": "PU073",
-   "kg_per_m": 4.56,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Arecibo",
-   "seg_id": "PU063",
-   "kg_per_m": 4.4,
-   "risk_tier": "high"
-  },
-  {
-   "name": "Rinc\u00f3n / Punta Hig\u00fcero",
-   "seg_id": "PU051",
-   "kg_per_m": 4.18,
+   "kg_per_m": 8.44,
    "risk_tier": "high"
   },
   {
    "name": "Isabela / Jobos",
    "seg_id": "PU058",
-   "kg_per_m": 4.02,
+   "kg_per_m": 6.5,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Vieques / Isabel Segunda",
+   "seg_id": "VI003",
+   "kg_per_m": 5.66,
    "risk_tier": "high"
   },
   {
    "name": "Quebradillas",
-   "seg_id": "PU062",
-   "kg_per_m": 2.75,
+   "seg_id": "PU060",
+   "kg_per_m": 3.86,
    "risk_tier": "high"
   },
   {
    "name": "Barceloneta / Punta Morillos",
-   "seg_id": "PU066",
+   "seg_id": "PU068",
+   "kg_per_m": 3.85,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Arecibo",
+   "seg_id": "PU064",
+   "kg_per_m": 3.3,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Arecibo",
+   "seg_id": "PU063",
+   "kg_per_m": 3.06,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Vega Baja / Manat\u00ed",
+   "seg_id": "PU073",
+   "kg_per_m": 2.62,
+   "risk_tier": "high"
+  },
+  {
+   "name": "Gu\u00e1nica",
+   "seg_id": "PU028",
    "kg_per_m": 2.46,
    "risk_tier": "high"
   },
   {
-   "name": "Isabela / Jobos",
-   "seg_id": "PU057",
-   "kg_per_m": 2.29,
+   "name": "Arecibo",
+   "seg_id": "PU065",
+   "kg_per_m": 2.23,
    "risk_tier": "high"
   }
  ],
@@ -176,14 +176,14 @@
   "mixing_height_m": 2.5
  },
  "notes": [
-  "WRF wind runs 109 h of the 120 h horizon; wind is held constant beyond that"
+  "WRF wind runs 103 h of the 120 h horizon; wind is held constant beyond that"
  ],
  "status": {
   "wind": {
    "ok": true,
    "dataset": "wrf_nmm_2km_best_agg",
-   "n_fields": 113,
-   "covered_hours": 109.0,
+   "n_fields": 106,
+   "covered_hours": 103.0,
    "horizon_hours": 120,
    "reason": ""
   },
@@ -191,7 +191,7 @@
    "ok": true,
    "n_learned": 4,
    "reason": "",
-   "history_age_days": 128.0,
+   "history_age_days": 128.2,
    "history_rows": 5291
   }
  }
